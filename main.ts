@@ -2,7 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const ENTRY =
-  "I saved your message for a proper reply, promoted it to important, and important things in my life get admired from a distance for days.";
+  "I saved your message for a proper reply, promoted it to important, and important things in my life get admired from a distance for three business days.";
 
 function validate(entry: string): void {
   if (entry.length < 1 || entry.length > 200) {

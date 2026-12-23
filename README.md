@@ -6,9 +6,9 @@
 
 Entry for the make.fun bounty [Left on Read, One Sentence: Your Funniest Excuse](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa).
 
-The program writes one sentence (136 characters) — the funniest excuse for leaving someone on read without replying. The joke: saving a message for a proper reply promotes it to "important", and important things get admired from a distance instead of answered:
+The program writes one sentence (151 characters) — the funniest excuse for leaving someone on read without replying. The joke: saving a message for a proper reply promotes it to "important", and important things get admired from a distance instead of answered:
 
-> I saved your message for a proper reply, promoted it to important, and important things in my life get admired from a distance for days.
+> I saved your message for a proper reply, promoted it to important, and important things in my life get admired from a distance for three business days.
 
 ## Run
 
